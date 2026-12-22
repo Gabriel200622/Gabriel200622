@@ -12,7 +12,6 @@ I'm open to remote roles worldwide and jobs in Peru. See my [portfolio](https://
 | [Elyon](https://www.biggabo.com/work/elyon) | Team workspace that AI agents can work in too | Go, PostgreSQL, Yjs, Next.js, React Native |
 | [Kreando](https://www.biggabo.com/work/kreando) | Mobile marketplace where businesses hire creators to make short videos | Rust, PostgreSQL, React Native |
 | [Neptune](https://github.com/zevem/neptune) | Open-source terminal drawn on the GPU | Rust, wgpu |
-| [StarkIDE](https://www.biggabo.com/work/starkide) | Desktop IDE for running several coding agents side by side | Rust, Electron, React |
 
 Most of these are private repositories. The open-source ones are [Neptune](https://github.com/zevem/neptune), [Neptune Finder](https://github.com/zevem/neptune-finder), a file explorer, and [Neptune Video](https://github.com/zevem/neptune-video), a video editor.
 
